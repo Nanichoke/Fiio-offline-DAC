@@ -1,3 +1,7 @@
+
+<img width="1555" height="1052" alt="Screenshot 2026-12-16 224232" src="https://github.com/user-attachments/assets/75dbfb1e-265e-4ded-b5d5-1fa9cda6af03" />
+<img width="1546" height="1052" alt="Screenshot 2026-12-16 224245" src="https://github.com/user-attachments/assets/4b5a0d9f-6eee-4690-9c7a-7a31369d0dc6" />
+
 # FiiO Support
 
 > Ứng dụng không chính thức, không liên quan tới FiiO. Sử dụng tự chịu rủi ro.
