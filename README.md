@@ -1,6 +1,7 @@
 
-<img width="1555" height="1052" alt="Screenshot 2026-12-16 224232" src="https://github.com/user-attachments/assets/75dbfb1e-265e-4ded-b5d5-1fa9cda6af03" />
-<img width="1546" height="1052" alt="Screenshot 2026-12-16 224245" src="https://github.com/user-attachments/assets/4b5a0d9f-6eee-4690-9c7a-7a31369d0dc6" />
+<img width="1545" height="1052" alt="Screenshot 2026-12-16 224607" src="https://github.com/user-attachments/assets/89937feb-b209-45a6-ad34-b0609d44b620" />
+<img width="1547" height="1055" alt="Screenshot 2026-12-16 224556" src="https://github.com/user-attachments/assets/30d972ac-a624-48f8-b6b1-a110da9d9f28" />
+
 
 # FiiO Support
 
